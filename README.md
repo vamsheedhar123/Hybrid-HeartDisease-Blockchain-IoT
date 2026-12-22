@@ -15,24 +15,3 @@ The framework combines an **Improved Capsule Squeeze-and-Excitation (SE) Scalabl
 
 ---
 
-## 🛠️ System Requirements & Environment
-
-### Hardware Specifications
-| Parameter | Specification |
-| :--- | :--- |
-| **CPU** | Intel Core i7-11700 CPU @ 2.50 GHz |
-| **RAM** | 32 GB DDR4 |
-| **GPU** | NVIDIA T4 GPU (16 GB VRAM) |
-| **CUDA Version** | CUDA 11.2 |
-
-### Software & Library Dependencies
-| Software / Library | Version |
-| :--- | :--- |
-| **Python** | `3.10.12` |
-| **TensorFlow** | `2.10.0` |
-| **Keras** | `2.10.0` |
-| **PyCryptodome** | `3.18.0` |
-| **Global Seed** | `42` |
-
----
-
